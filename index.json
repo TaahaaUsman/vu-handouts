@@ -70,6 +70,16 @@
     "chapterCount": 22
   },
   {
+    "subjectCode": "BIO401",
+    "subjectName": "Biostatistics",
+    "chapterCount": 88
+  },
+  {
+    "subjectCode": "BIO503",
+    "subjectName": "Biological Physics",
+    "chapterCount": 17
+  },
+  {
     "subjectCode": "BIO731",
     "subjectName": "Advanced Molecular Biology",
     "chapterCount": 12
@@ -90,6 +100,11 @@
     "chapterCount": 45
   },
   {
+    "subjectCode": "BNK604",
+    "subjectName": "Management of Financial Institutions",
+    "chapterCount": 45
+  },
+  {
     "subjectCode": "BT101",
     "subjectName": "Ecology, Biodiversity & Evolution-I",
     "chapterCount": 152
@@ -103,6 +118,11 @@
     "subjectCode": "BT401",
     "subjectName": "Genetic Resources and Conservation",
     "chapterCount": 88
+  },
+  {
+    "subjectCode": "BT402",
+    "subjectName": "BT402",
+    "chapterCount": 51
   },
   {
     "subjectCode": "BT404",
@@ -130,6 +150,16 @@
     "chapterCount": 18
   },
   {
+    "subjectCode": "BT505",
+    "subjectName": "Biosensors",
+    "chapterCount": 9
+  },
+  {
+    "subjectCode": "BT601",
+    "subjectName": "Virology",
+    "chapterCount": 51
+  },
+  {
     "subjectCode": "BT603",
     "subjectName": "Fermentation Technology",
     "chapterCount": 55
@@ -143,6 +173,11 @@
     "subjectCode": "BT733",
     "subjectName": "Bioethics, Biosecurity and Biosafety",
     "chapterCount": 20
+  },
+  {
+    "subjectCode": "CHE201",
+    "subjectName": "Physical Chemistry",
+    "chapterCount": 111
   },
   {
     "subjectCode": "CHE301",
@@ -163,6 +198,11 @@
     "subjectCode": "CS202",
     "subjectName": "Fundamentals of Front End Development",
     "chapterCount": 298
+  },
+  {
+    "subjectCode": "CS204",
+    "subjectName": "CS204",
+    "chapterCount": 15
   },
   {
     "subjectCode": "CS205",
@@ -188,6 +228,11 @@
     "subjectCode": "CS304",
     "subjectName": "Object Oriented Programming",
     "chapterCount": 45
+  },
+  {
+    "subjectCode": "CS310",
+    "subjectName": "Open Source Web Application Development",
+    "chapterCount": 16
   },
   {
     "subjectCode": "CS311",
@@ -230,6 +275,11 @@
     "chapterCount": 45
   },
   {
+    "subjectCode": "CS409",
+    "subjectName": "Database Administration",
+    "chapterCount": 250
+  },
+  {
     "subjectCode": "CS410",
     "subjectName": "Visual Programming",
     "chapterCount": 30
@@ -238,6 +288,11 @@
     "subjectCode": "CS411",
     "subjectName": "Visual Programming",
     "chapterCount": 45
+  },
+  {
+    "subjectCode": "CS420",
+    "subjectName": "Mobile Web Development",
+    "chapterCount": 42
   },
   {
     "subjectCode": "CS432",
@@ -263,6 +318,11 @@
     "subjectCode": "CS504",
     "subjectName": "Software Engineering I",
     "chapterCount": 44
+  },
+  {
+    "subjectCode": "CS505",
+    "subjectName": "Virtual Systems and Services",
+    "chapterCount": 6
   },
   {
     "subjectCode": "CS506",
@@ -320,6 +380,11 @@
     "chapterCount": 5
   },
   {
+    "subjectCode": "CS608",
+    "subjectName": "Software Verification and Validation",
+    "chapterCount": 15
+  },
+  {
     "subjectCode": "CS609",
     "subjectName": "System Programming",
     "chapterCount": 98
@@ -348,6 +413,21 @@
     "subjectCode": "CS620",
     "subjectName": "Modelling and Simulation",
     "chapterCount": 13
+  },
+  {
+    "subjectCode": "CS621",
+    "subjectName": "Parallel and Distributed Computing",
+    "chapterCount": 15
+  },
+  {
+    "subjectCode": "CS625",
+    "subjectName": "Professional Practices",
+    "chapterCount": 7
+  },
+  {
+    "subjectCode": "CS636",
+    "subjectName": "Formal Methods",
+    "chapterCount": 54
   },
   {
     "subjectCode": "CS701",
@@ -435,6 +515,16 @@
     "chapterCount": 45
   },
   {
+    "subjectCode": "ECO607",
+    "subjectName": "Mathematical Economics II",
+    "chapterCount": 197
+  },
+  {
+    "subjectCode": "ECO612",
+    "subjectName": "ECO612",
+    "chapterCount": 87
+  },
+  {
     "subjectCode": "EDU101",
     "subjectName": "Foundations of Education",
     "chapterCount": 13
@@ -448,6 +538,11 @@
     "subjectCode": "EDU301",
     "subjectName": "General Methods of Teaching",
     "chapterCount": 45
+  },
+  {
+    "subjectCode": "EDU302",
+    "subjectName": "Human Development and Learning",
+    "chapterCount": 87
   },
   {
     "subjectCode": "EDU303",
@@ -495,6 +590,11 @@
     "chapterCount": 260
   },
   {
+    "subjectCode": "EDU409",
+    "subjectName": "Teaching of Literacy and Language",
+    "chapterCount": 112
+  },
+  {
     "subjectCode": "EDU410",
     "subjectName": "Teaching of Literacy Skills",
     "chapterCount": 15
@@ -508,6 +608,11 @@
     "subjectCode": "EDU431",
     "subjectName": "Test Development & Evaluation",
     "chapterCount": 16
+  },
+  {
+    "subjectCode": "EDU433",
+    "subjectName": "Professionalism in Teaching",
+    "chapterCount": 150
   },
   {
     "subjectCode": "EDU501",
@@ -573,6 +678,21 @@
     "subjectCode": "EDU712",
     "subjectName": "Quantitative Research Methods in Education",
     "chapterCount": 10
+  },
+  {
+    "subjectCode": "EDUA405",
+    "subjectName": "Assessment and Evaluation in Early Years of Education",
+    "chapterCount": 227
+  },
+  {
+    "subjectCode": "EDUA430",
+    "subjectName": "Use of ICT for Early Childhood Education",
+    "chapterCount": 196
+  },
+  {
+    "subjectCode": "EDUA516",
+    "subjectName": "Teaching of English in Early Childhood",
+    "chapterCount": 204
   },
   {
     "subjectCode": "ENG001",
@@ -660,6 +780,11 @@
     "chapterCount": 41
   },
   {
+    "subjectCode": "ENG514",
+    "subjectName": "Teaching Listening and Speaking Skills",
+    "chapterCount": 45
+  },
+  {
     "subjectCode": "ENG515",
     "subjectName": "Teaching of Reading and Writing Skills",
     "chapterCount": 32
@@ -685,9 +810,29 @@
     "chapterCount": 41
   },
   {
+    "subjectCode": "ENG520",
+    "subjectName": "Testing and Evaluation",
+    "chapterCount": 144
+  },
+  {
     "subjectCode": "ENG522",
     "subjectName": "Applied Linguistics",
     "chapterCount": 88
+  },
+  {
+    "subjectCode": "ENG523",
+    "subjectName": "Discourse Analysis",
+    "chapterCount": 16
+  },
+  {
+    "subjectCode": "ENG527",
+    "subjectName": "Language and Gender",
+    "chapterCount": 263
+  },
+  {
+    "subjectCode": "ENG529",
+    "subjectName": "Technology in Language Teaching",
+    "chapterCount": 15
   },
   {
     "subjectCode": "FIN611",
@@ -708,6 +853,11 @@
     "subjectCode": "FIN623",
     "subjectName": "Taxation Management",
     "chapterCount": 20
+  },
+  {
+    "subjectCode": "FIN624",
+    "subjectName": "Islamic Mode of Financing",
+    "chapterCount": 13
   },
   {
     "subjectCode": "FIN625",
@@ -740,6 +890,11 @@
     "chapterCount": 45
   },
   {
+    "subjectCode": "HRM623",
+    "subjectName": "Leadership and Team Management",
+    "chapterCount": 45
+  },
+  {
     "subjectCode": "HRM624",
     "subjectName": "Conflict Management",
     "chapterCount": 45
@@ -763,6 +918,11 @@
     "subjectCode": "IT430",
     "subjectName": "E-Commerce",
     "chapterCount": 45
+  },
+  {
+    "subjectCode": "IT601",
+    "subjectName": "System and Network Administration",
+    "chapterCount": 209
   },
   {
     "subjectCode": "MCD401",
@@ -820,6 +980,11 @@
     "chapterCount": 45
   },
   {
+    "subjectCode": "MCM431",
+    "subjectName": "Development Communication",
+    "chapterCount": 15
+  },
+  {
     "subjectCode": "MCM501",
     "subjectName": "Advertising for Print and Electronic Media",
     "chapterCount": 15
@@ -845,6 +1010,21 @@
     "chapterCount": 45
   },
   {
+    "subjectCode": "MCM517",
+    "subjectName": "Online Journalism",
+    "chapterCount": 15
+  },
+  {
+    "subjectCode": "MCM520",
+    "subjectName": "Contemporary Mass Media",
+    "chapterCount": 15
+  },
+  {
+    "subjectCode": "MCM531",
+    "subjectName": "Community Journalism",
+    "chapterCount": 15
+  },
+  {
     "subjectCode": "MCM601",
     "subjectName": "Media Management",
     "chapterCount": 15
@@ -858,6 +1038,11 @@
     "subjectCode": "MCM610",
     "subjectName": "Mass Communication Law & Ethics",
     "chapterCount": 15
+  },
+  {
+    "subjectCode": "MGM628",
+    "subjectName": "Organizational Development",
+    "chapterCount": 45
   },
   {
     "subjectCode": "MGMT611",
@@ -1030,6 +1215,11 @@
     "chapterCount": 43
   },
   {
+    "subjectCode": "MGT713",
+    "subjectName": "Production and Operations Management",
+    "chapterCount": 45
+  },
+  {
     "subjectCode": "MKT501",
     "subjectName": "Marketing Management",
     "chapterCount": 44
@@ -1115,9 +1305,24 @@
     "chapterCount": 20
   },
   {
+    "subjectCode": "MTH304",
+    "subjectName": "MTH304",
+    "chapterCount": 14
+  },
+  {
     "subjectCode": "MTH401",
     "subjectName": "Differential Equations",
     "chapterCount": 54
+  },
+  {
+    "subjectCode": "MTH403",
+    "subjectName": "MTH403",
+    "chapterCount": 14
+  },
+  {
+    "subjectCode": "MTH404",
+    "subjectName": "Dynamics",
+    "chapterCount": 22
   },
   {
     "subjectCode": "MTH501",
@@ -1160,6 +1365,26 @@
     "chapterCount": 90
   },
   {
+    "subjectCode": "MTH642",
+    "subjectName": "MTH642",
+    "chapterCount": 13
+  },
+  {
+    "subjectCode": "MTH643",
+    "subjectName": "Introduction to MATLAB",
+    "chapterCount": 24
+  },
+  {
+    "subjectCode": "MTH646",
+    "subjectName": "Partial Differential Equations",
+    "chapterCount": 18
+  },
+  {
+    "subjectCode": "MTH647",
+    "subjectName": "MTH647",
+    "chapterCount": 93
+  },
+  {
     "subjectCode": "MTH701",
     "subjectName": "Advanced Differential Equations",
     "chapterCount": 35
@@ -1183,6 +1408,11 @@
     "subjectCode": "PAK301",
     "subjectName": "Pakistan Studies",
     "chapterCount": 30
+  },
+  {
+    "subjectCode": "PAK522",
+    "subjectName": "Ideology and Constitution of Pakistan",
+    "chapterCount": 15
   },
   {
     "subjectCode": "PHY101",
@@ -1285,8 +1515,18 @@
     "chapterCount": 45
   },
   {
+    "subjectCode": "PSY515",
+    "subjectName": "Cross-Cultural Psychology",
+    "chapterCount": 25
+  },
+  {
     "subjectCode": "PSY610",
     "subjectName": "Neurological Bases of Behavior",
+    "chapterCount": 45
+  },
+  {
+    "subjectCode": "PSY611",
+    "subjectName": "Ethical Issues in Psychology",
     "chapterCount": 45
   },
   {
@@ -1300,9 +1540,24 @@
     "chapterCount": 45
   },
   {
+    "subjectCode": "SE601",
+    "subjectName": "Software Construction and Development",
+    "chapterCount": 59
+  },
+  {
+    "subjectCode": "SE602",
+    "subjectName": "Software Re-Engineering",
+    "chapterCount": 58
+  },
+  {
     "subjectCode": "SOC101",
     "subjectName": "Introduction to Sociology",
     "chapterCount": 45
+  },
+  {
+    "subjectCode": "SOC201",
+    "subjectName": "Social Statistics",
+    "chapterCount": 88
   },
   {
     "subjectCode": "SOC301",
@@ -1330,9 +1585,29 @@
     "chapterCount": 45
   },
   {
+    "subjectCode": "SOC404",
+    "subjectName": "Pakistani Society and Culture",
+    "chapterCount": 190
+  },
+  {
+    "subjectCode": "SOC602",
+    "subjectName": "Sociology of Education",
+    "chapterCount": 106
+  },
+  {
     "subjectCode": "SOC603",
     "subjectName": "Sociology of Development",
     "chapterCount": 45
+  },
+  {
+    "subjectCode": "SOC604",
+    "subjectName": "Community Development",
+    "chapterCount": 179
+  },
+  {
+    "subjectCode": "SOC609",
+    "subjectName": "Qualitative Research Methods",
+    "chapterCount": 166
   },
   {
     "subjectCode": "STA100",
@@ -1345,6 +1620,16 @@
     "chapterCount": 45
   },
   {
+    "subjectCode": "STA404",
+    "subjectName": "Regression and Correlation Analysis",
+    "chapterCount": 26
+  },
+  {
+    "subjectCode": "STA406",
+    "subjectName": "Statistical Inference",
+    "chapterCount": 90
+  },
+  {
     "subjectCode": "STA630",
     "subjectName": "Research Methods",
     "chapterCount": 53
@@ -1353,6 +1638,11 @@
     "subjectCode": "STA632",
     "subjectName": "Sampling Techniques",
     "chapterCount": 28
+  },
+  {
+    "subjectCode": "STA641",
+    "subjectName": "STA641",
+    "chapterCount": 30
   },
   {
     "subjectCode": "STA642",
@@ -1370,9 +1660,44 @@
     "chapterCount": 44
   },
   {
+    "subjectCode": "URD101",
+    "subjectName": "Urdu",
+    "chapterCount": 45
+  },
+  {
+    "subjectCode": "ZOO101",
+    "subjectName": "Biological Techniques",
+    "chapterCount": 18
+  },
+  {
+    "subjectCode": "ZOO102",
+    "subjectName": "Principles of Animal Life I",
+    "chapterCount": 14
+  },
+  {
+    "subjectCode": "ZOO201",
+    "subjectName": "Animal Diversity (Invertebrates)",
+    "chapterCount": 18
+  },
+  {
+    "subjectCode": "ZOO202",
+    "subjectName": "ZOO202",
+    "chapterCount": 39
+  },
+  {
     "subjectCode": "ZOO301",
     "subjectName": "Animal Form & Function-I",
     "chapterCount": 5
+  },
+  {
+    "subjectCode": "ZOO403",
+    "subjectName": "Animal Behavior",
+    "chapterCount": 38
+  },
+  {
+    "subjectCode": "ZOO501",
+    "subjectName": "Developmental Biology",
+    "chapterCount": 83
   },
   {
     "subjectCode": "ZOO502",
@@ -1393,5 +1718,25 @@
     "subjectCode": "ZOO505",
     "subjectName": "Cell and Molecular Biology",
     "chapterCount": 15
+  },
+  {
+    "subjectCode": "ZOO506",
+    "subjectName": "Applied Entomology and Pest Management",
+    "chapterCount": 13
+  },
+  {
+    "subjectCode": "ZOO507",
+    "subjectName": "Principles of Animal Ecology",
+    "chapterCount": 16
+  },
+  {
+    "subjectCode": "ZOO510",
+    "subjectName": "Economic Zoology",
+    "chapterCount": 105
+  },
+  {
+    "subjectCode": "ZOO511",
+    "subjectName": "Principles of Systematics",
+    "chapterCount": 95
   }
 ]
